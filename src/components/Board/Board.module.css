@@ -1,0 +1,37 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, var(--cell-size-mobile));
+  gap: 8px;
+  padding: 1rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(233, 30, 140, 0.12);
+  border: 2px solid var(--color-primary-light);
+}
+
+.boardDraw {
+  border-color: var(--color-primary-dark);
+  opacity: 0.85;
+  animation: drawPulse 800ms ease-in-out forwards;
+}
+
+@keyframes drawPulse {
+  0% {
+    border-color: var(--color-primary-light);
+  }
+  50% {
+    border-color: var(--color-primary-dark);
+    opacity: 0.85;
+  }
+  100% {
+    border-color: var(--color-primary-dark);
+    opacity: 0.75;
+  }
+}
+
+@media (min-width: 768px) {
+  .board {
+    grid-template-columns: repeat(3, var(--cell-size-desktop));
+    gap: 12px;
+  }
+}

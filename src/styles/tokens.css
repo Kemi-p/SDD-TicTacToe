@@ -1,0 +1,15 @@
+/* Pink theme CSS custom properties — single source of truth for all colours and sizing */
+:root {
+  --color-primary:        #e91e8c;
+  --color-primary-light:  #f48fb1;
+  --color-primary-dark:   #ad1457;
+  --color-surface:        #fff0f6;
+  --color-on-primary:     #ffffff;
+  --color-text:           #1a1a2e;
+
+  --cell-size-mobile:     min(28vw, 110px);
+  --cell-size-desktop:    120px;
+
+  --border-radius-cell:   12px;
+  --animation-duration:   500ms;
+}
